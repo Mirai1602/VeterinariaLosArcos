@@ -1,0 +1,36 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.titulo_Principal {
+    font-size: 3rem;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.Subtitulo {
+    font-size: 1.5rem;
+    color: #34495e;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+form label {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+form input {
+    border-radius: 8px;
+}
+
+.Boton_registro {
+    text-align: center;
+}
+
+.Boton_registro .btn {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+}
